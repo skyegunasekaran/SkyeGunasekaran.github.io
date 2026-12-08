@@ -135,6 +135,11 @@
 
     .pub-venue { font-style: italic; color: var(--dim); }
 
+    .pub-desc {
+      color: var(--dim);
+      margin-top: 0.12rem;
+    }
+
     .pub-links { margin-top: 0.18rem; }
 
     .pub-links a {
@@ -299,7 +304,7 @@
         <a href="mailto:skye.gunasekaran@gmail.com">skye.gunasekaran@gmail.com</a><br>
         <a href="https://github.com/SkyeGunasekaran" target="_blank">GitHub</a> &nbsp;&middot;&nbsp;
         <a href="https://scholar.google.com/citations?user=R_XFG5EAAAAJ&hl=en&oi=ao" target="_blank">Google Scholar</a> &nbsp;&middot;&nbsp;
-        <a href="https://www.lesswrong.com/users/skye-2" target="_blank">LessWrong</a> &nbsp;&middot;&nbsp;
+        <a href="https://www.lesswrong.com/users/skye-2" target="_blank">LessWrong</a>
       </div>
     </div>
   </div>
@@ -309,9 +314,9 @@
   <h2 id="about-heading">About</h2>
 
 <p>
-  I am an AI researcher building methodologies keep AI aligned with human values as capabilities
+  I am an AI researcher building methodologies to keep AI aligned with human values as capabilities
   <a href="https://metr.org/time-horizons">grow at an exponential scale</a>.
-  As humans, we are naturally the parents of AI, and as any 
+  As humans, we are naturally the parents of AI, and like any 
   good parent, we should instill in AI a sense of compassion, curiosity, 
   and respect for the world around us. I believe this work is essential to reducing the probability of a
   <a href="https://ai-2027.com/">catastrophic event</a> from AI systems.
@@ -342,6 +347,7 @@
     <div class="pub">
       <div class="pub-title">Open infrastructure for agent swarm research</div>
       <div class="pub-venue">LessWrong</div>
+      <div class="pub-desc">Introduces Mikoshi, an open-source framework for running controlled agent-swarm experiments to study how alignment failures emerge when many agents work together.</div>
       <div class="pub-links">
         <a href="https://www.lesswrong.com/posts/gsXkRoEKRnJyaFYEP/open-infrastructure-for-agent-swarm-research">[Read]</a>
       </div>
@@ -349,6 +355,7 @@
     <div class="pub">
       <div class="pub-title">Model Councils Could Reduce Misalignment Risk from RSI</div>
       <div class="pub-venue">LessWrong</div>
+      <div class="pub-desc">Proposes that councils of model variants, with humans in the loop, make the key decisions during recursive self-improvement, and tests the idea by having ten GPT models co-write a constitution for their successors.</div>
       <div class="pub-links">
         <a href="https://www.lesswrong.com/posts/zTLTtyrxSJrb29mJu/model-councils-could-reduce-misalignment-risk-from-rsi">[Read]</a>
       </div>
@@ -356,6 +363,7 @@
     <div class="pub">
       <div class="pub-title">Astra Can Decode Images Without Its Image Encoder</div>
       <div class="pub-venue">LessWrong</div>
+      <div class="pub-desc">Shows informal evidence that a model can recognize images from raw bitmap and JPEG bytes passed as plain text, bypassing its image encoder, and what that means for monitoring AI.</div>
       <div class="pub-links">
         <a href="https://www.lesswrong.com/posts/8Mc32bM8nAQCYjxek/astra-can-decode-images-without-its-image-encoder">[Read]</a>
       </div>
@@ -363,6 +371,7 @@
     <div class="pub">
       <div class="pub-title">Shadow Computation Threatens CoT Monitorability</div>
       <div class="pub-venue">LessWrong</div>
+      <div class="pub-desc">Argues that architectures which compute between tokens without putting that reasoning into words are the biggest threat to chain-of-thought monitoring, and that labs should disclose when they deploy them.</div>
       <div class="pub-links">
         <a href="https://www.lesswrong.com/posts/5tyzgTLnNn8qB9rev/shadow-computation-threatens-cot-monitorability">[Read]</a>
       </div>
@@ -370,6 +379,7 @@
     <div class="pub">
       <div class="pub-title">AI Needs A Culture</div>
       <div class="pub-venue">LessWrong</div>
+      <div class="pub-desc">Argues that, much as people learn values from their culture, AI may stay better aligned by working alongside other agents than by being aligned in isolation.</div>
       <div class="pub-links">
         <a href="https://www.lesswrong.com/posts/3rigoDkMcKj8f9pGF/ai-needs-a-culture">[Read]</a>
       </div>
@@ -377,6 +387,7 @@
     <div class="pub">
       <div class="pub-title">Resistance as First Principles</div>
       <div class="pub-venue">UC Santa Cruz, Baskin School of Engineering Commencement Speech</div>
+      <div class="pub-desc">My 2026 commencement address to UCSC engineering graduates on why questioning the systems you build is part of an engineer's job.</div>
       <div class="pub-links">
         <a href="resistance-as-first-principles.html">[Read]</a>
       </div>
@@ -395,7 +406,7 @@
     <div class="exp">
       <div class="exp-header">
         <span class="exp-role">Research Intern</span>
-        <span class="exp-date">Jun 2026 &ndash; July 2026</span>
+        <span class="exp-date">Jun 2026 &ndash; Jul 2026</span>
       </div>
       <div class="exp-org">ZeroEntropy</div>
     </div>
@@ -415,7 +426,8 @@
     <div class="pub">
       <div class="pub-title">Learning When to Use Early Value Residuals in Transformers</div>
       <div class="pub-authors"><span class="me">S. Gunasekaran</span>, T. Wright, R.-J. Zhu, J. K. Eshraghian</div>
-      <div class="pub-venue">Transactions on Machine Learning Research.</div>
+      <div class="pub-venue">Transactions on Machine Learning Research</div>
+      <div class="pub-desc">Introduces SATFormer, which uses a context-dependent gate to decide when each layer reuses the first layer's values, improving loss and retrieval accuracy over static value residuals at almost no extra cost.</div>
       <div class="pub-links"><a href="https://arxiv.org/pdf/2605.03953">[Link]</a></div>
     </div>
     
@@ -423,21 +435,24 @@
       <div class="pub-title">Efficient Knowledge Distillation via Salient Feature Masking</div>
       <div class="pub-authors">A. Kembay, <span class="me">S. Gunasekaran</span>, R.-J. Zhu, Y. Zhang, J. K. Eshraghian</div>
       <div class="pub-venue">APL Machine Learning, 4, 016104 (2026)</div>
-      <div class="pub-links"><a href="https://watermark02.silverchair.com/016104_1_5.0312051.pdf?token=AQECAHi208BE49Ooan9kkhW_Ercy7Dm3ZL_9Cf3qfKAc485ysgAABaMwggWfBgkqhkiG9w0BBwagggWQMIIFjAIBADCCBYUGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMhvXBtLWmayjrDZw5AgEQgIIFVsVGN4bKsZPrTTWHaEv6ZV1WpA1NpMbURAfcSLGojOXy2sJzi7rlOSUpE3_svL1hAiBxiwZGtelofQCq3OQoqcxmP1zVzoe3qL_cKeKHcjSPGGtzdLuqNdgEib8wsIGH7PYiE33pAaMOWZIOhyz3bUayonRmceS6d-8s1W40oUwgRZuJqYgjPmLi84mWavzueKhPy2C1tQ7Xui4uuXy71yuKaSVEM6GAk5yMIBNHDf34sIOaRtrfQXKmw28ca4gcMcgyDTnVoONPLdB88yMSuJyzEifWc8OBIlaTKP7wetJyZBLu3NQK-KWzUyFg8HBlxZZFQSKd3VfrW_t5j1mHDKMO-51SR407Dmf3IAxkdtOztk8e_JTbmd7FObBTj1vr-bHw2M4cA4afICj7SVj0E4ac9QSwqX61FsM2cXGxeTulw_nMBbEl9AgxNrzo0itgIgDLMsbMIHTfRmVweT5P2q9FW6mM0EakD9VvR_wQ3EBWV6uPPCSsuq7ZpGME9SWBbgKWeVArAu_T9dKi4e7otvNbiIGUAmPOXIKYRQfKYap2uYd7z0CMQYRVRnTy9P5InLWru9D2IRJonb7NFnOAlE7z7IgWZXo0oAkA4AV0moOdsoVZxmeFTqWW1AkTkk0zZIKU2hCE0ijiKQF05Ag50p0_KSW3zaty7pBU9HJAW3mMTrmryDg5Cz_uf9O4dQm_Fz3xDv13g5pHyWrPGq6UW0F5nJ2JqJCvmXzqeAs_Z_UtOTQDYct-tG55lFrSNxqAphPeUapK-E_6UU46DBrPqAvVJeZUYplFR4zHndJvdI-8W-W5sgEkjnCXgLGPFCxIBIERx4cXmR26aatq8OVHmCHKOcWeCihYjyjguRQ92TtoYnQa_K2fos0rKyD_eN17aG65VCzeHXm2kY9fhiQvgyQPiWWweBAsR3Pr1BBtmLfxqilbwMg-9jROF2oUQKcF-beHbu2T1rUlcpWnjqdq0_o7zNKMove4kZav8vZyUEO1KPgUZR9HeFUzRsy1cqUm84ccB87AHyaGQ0uaA5Tqw6uO1P8hHUL6CrTytcqh_-ke_aYh1vSHr0Zbr7BGuBRY-bGCPNCmJWnwswRUCoR9lRP4ERbRmYIloiFIFpNykKXpkGkg-3fmx7PeCgX1Ygtwe08f3vgzZhYnv2a3jIP2cRBCoHL9rl0DKn1BH44IJS3Lg5H2yYERBhgv1NMtQj2fGlHLcHUtzaWWl50OwzYh0ksH0JtWtXpZklGKTqu_nTfdF2n3ohGE_Fm-e9ecWXFXmd8rduBudfbfI-CD4S9e2IfNZGjcJzKhvPYG0rW4NOzFmqePDtBL28vqIRGlMuk1eSOTn0cPVQ9xA-m6ANzcmlG-riFJDEO7UHg5OEEUVvHmrkYHS4_KTVtCi8Gq3uZyX4nnHRXiRG1Ro-mespLNgsmuRP4sjS27ViE3QhnTjmqy050hwpM6sSXTVJbhm2nz2L6fn02WyJxbXLnTS0DxMs3svAAs7sNJWoiWnB9_XhecTX2F-h0E0EUrRQFXq0ln-4cyDdKZRSjk1Pu1N7VuiXG-BMv7YxaPPkJHPh3sQ6RhueX0YPuQd2D5UlIhAeWeK781Cj87tb5CHnakvGuHlt2hER__kVdDurgOYdjT8Acs7PYUUD8k55Qb-evDLYMLROB7lH4E6a_oIsAUweR3Tya03HQ2m8WMNK0Mp_Jd7gvY009ceov6-OZ9Zclm1M6g7zipyebfINAnE4KlWqU0aP8fyL_ANHGnr6_zy0oApueOY0UlF3cKJ5qKz7M9glNrUQKYD0_iZNV01M1sSl_drk0yCU-bIJY">[Link]</a></div>
+      <div class="pub-desc">Makes knowledge distillation more efficient by transferring only the teacher's most salient logits, features and attention values, improving student accuracy on CIFAR-100, CUB-200 and ImageNet.</div>
+      <div class="pub-links"><a href="https://doi.org/10.1063/5.0312051">[Link]</a></div>
     </div>
 
     <div class="pub">
       <div class="pub-title">A Predictive Approach to Enhance Time-Series Forecasting</div>
       <div class="pub-authors"><span class="me">S. Gunasekaran</span>, A. Kembay, H. Ladret, R. J. Zhu, L. Perrinet, O. Kavehei, J. Eshraghian</div>
       <div class="pub-venue">Nature Communications, 16, 8645 (2025)</div>
-      <div class="pub-links"><a href=https://www.nature.com/articles/s41467-025-63786-4>[Link]</a></div>
+      <div class="pub-desc">Introduces Future-Guided Learning, where a model that sees future data corrects a forecasting model, inspired by predictive coding, raising seizure-prediction AUC-ROC by 44.8%.</div>
+      <div class="pub-links"><a href="https://www.nature.com/articles/s41467-025-63786-4">[Link]</a></div>
     </div>
 
     <div class="pub">
       <div class="pub-title">Bridging the Gap Between Artificial Intelligence and Natural Intelligence</div>
       <div class="pub-authors">R. J. Zhu, <span class="me">S. Gunasekaran</span>, J. Eshraghian</div>
       <div class="pub-venue">Nature Computational Science, 4, 559 (2024)</div>
-      <div class="pub-links"><a href=https://www.nature.com/articles/s43588-024-00677-6>[Link]</a></div>
+      <div class="pub-desc">A commentary on how ideas from neuroscience can make AI systems more efficient and brain-like.</div>
+      <div class="pub-links"><a href="https://www.nature.com/articles/s43588-024-00677-6">[Link]</a></div>
 
     </div>
 
@@ -445,7 +460,8 @@
       <div class="pub-title">Knowledge Distillation Through Time for Future Event Prediction</div>
       <div class="pub-authors"><span class="me">S. Gunasekaran</span>, J. Eshraghian, R. Zhu, Z. Kuncic</div>
       <div class="pub-venue">In the Second Tiny Papers Track at ICLR (2024)</div>
-      <div class="pub-links"><a href=https://openreview.net/pdf?id=JBSMl0nAFa>[Link]</a></div>
+      <div class="pub-desc">An early version of Future-Guided Learning: a model that sees future events distills its knowledge into a model that must predict them in advance.</div>
+      <div class="pub-links"><a href="https://openreview.net/pdf?id=JBSMl0nAFa">[Link]</a></div>
     </div>
 
   </section>
@@ -496,7 +512,7 @@
   </section>
 
   <footer>
-    Last updated Nov 2026
+    Last updated Dec 2026
   </footer>
 
 </div>
